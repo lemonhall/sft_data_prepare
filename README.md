@@ -6,4 +6,8 @@
 
 使用的原始数据集为：
 
- https://huggingface.co/datasets/MLZoo/DPO-bad-boy-chinese-for-Qwen2.5/tree/main 
+ https://huggingface.co/datasets/MLZoo/DPO-bad-boy-chinese-for-Qwen2.5/tree/main
+
+---
+
+> **License notice (2026-12-20):** this repository is licensed under the **MIT + NO CLAUDE License (MITNC-1.0)** — see [LICENSE](LICENSE). It supersedes earlier license statements in this README. Third-party components keep their original licenses. Upstream license: https://github.com/the-shop/mitnc
